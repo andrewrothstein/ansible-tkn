@@ -1,8 +1,6 @@
 ---
-- include_role:
-    name: andrewrothstein.unarchive-deps
-- name: resolve platform specific vars
-  include_vars: '{{ item }}'
+- name: Resolve platform specific vars
+  ansible.builtin.include_vars: '{{ item }}'
   with_first_found:
     - files:
         - '{{ ansible_distribution }}-{{ ansible_distribution_release }}.yml'
@@ -11,48 +9,52 @@
       skip: true
       paths:
         - '{{ role_path }}/vars'
-- name: look for install in {{ tkn_install_exe }}
+- name: Look for install in {{ tkn_install_exe }}
   become: true
-  stat:
+  ansible.builtin.stat:
     path: '{{ tkn_install_exe }}'
   changed_when: false
   register: tkn_binary
-- when: not tkn_binary.stat.exists
+- name: Downloading and installing tkn
+  when: not tkn_binary.stat.exists
   block:
-    - name: downloading {{ tkn_url }} to {{ tkn_tmp_archive }}
+    - name: Downloading {{ tkn_url }} to {{ tkn_tmp_archive }}
       become: true
       become_user: root
-      get_url:
+      ansible.builtin.get_url:
         url: '{{ tkn_url }}'
         dest: '{{ tkn_tmp_archive }}'
         checksum: '{{ tkn_checksum }}'
-        mode: 0644
-    - name: mkdir {{ tkn_install_dir }}
+        mode: '644'
+    - name: Mkdir {{ tkn_install_dir }}
       become: true
       become_user: root
-      file:
+      ansible.builtin.file:
         path: '{{ tkn_install_dir }}'
         state: directory
-        mode: 0755
-    - name: unarchiving {{ tkn_tmp_archive }} to {{ tkn_install_dir }}
+        mode: '755'
+    - name: Installing andrewrothstein.unarchivedeps
+      ansible.builtin.include_role:
+        name: andrewrothstein.unarchivedeps
+    - name: Unarchiving {{ tkn_tmp_archive }} to {{ tkn_install_dir }}
       become: true
       become_user: root
-      unarchive:
+      ansible.builtin.unarchive:
         remote_src: true
         src: '{{ tkn_tmp_archive }}'
         dest: '{{ tkn_install_dir }}'
         creates: '{{ tkn_install_exe }}'
   always:
-    - name: rm {{ tkn_tmp_archive }}
+    - name: Rm {{ tkn_tmp_archive }}
       become: true
       become_user: root
-      file:
+      ansible.builtin.file:
         path: '{{ tkn_tmp_archive }}'
         state: absent
-- name: linking {{ tkn_install_exe }} to {{ tkn_install_link }}
+- name: Linking {{ tkn_install_exe }} to {{ tkn_install_link }}
   become: true
   become_user: root
-  file:
+  ansible.builtin.file:
     src: '{{ tkn_install_exe }}'
     dest: '{{ tkn_install_link }}'
     state: link

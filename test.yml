@@ -1,10 +1,13 @@
 ---
-- hosts: all
+- name: Testing andrewrothstein.tkn
+  hosts: all
   roles:
-  - role: '{{ playbook_dir }}'
+    - role: '{{ playbook_dir }}'
   tasks:
-  - command: /usr/local/bin/tkn version --component client
-    register: tkn_test_output
-  - name: tkn version --component client
-    debug:
-      msg: '{{ tkn_test_output.stdout }}'
+    - name: Executing 'tkn version --component client'
+      ansible.builtin.command: tkn version --component client
+      changed_when: false
+      register: tkn_test_output
+    - name: Output from 'tkn version --component client'
+      ansible.builtin.debug:
+        msg: '{{ tkn_test_output.stdout }}'

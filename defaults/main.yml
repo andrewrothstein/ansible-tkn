@@ -1,6 +1,6 @@
 ---
 # defaults file for tkn
-tkn_ver: 0.31.1
+tkn_ver: 0.37.0
 tkn_parent_install_dir: /usr/local
 
 tkn_mirror: https://github.com/tektoncd/cli/releases/download
@@ -41,3 +41,15 @@ tkn_checksums:
     Linux_x86_64: sha256:dc1a15443133ebc669dbebfab548f1d1abe401ce9034a3e61b0cd0364c34e75c
     # https://github.com/tektoncd/cli/releases/download/v0.31.1/tkn_0.31.1_Windows_x86_64.zip
     Windows_x86_64: sha256:f9a8c39d0ee6cf03a2a092466b0578c8740a4bddfc1910ce3042868cfac891b1
+  # https://github.com/tektoncd/cli/releases/download/v0.37.0/checksums.txt
+  '0.37.0':
+    # https://github.com/tektoncd/cli/releases/download/v0.37.0/tkn_0.37.0_Linux_aarch64.tar.gz
+    Linux_aarch64: sha256:9bc6e2aa07012c843bfaaf68b8d536f7d23a110f1ffa09dee5a12057f8712360
+    # https://github.com/tektoncd/cli/releases/download/v0.37.0/tkn_0.37.0_Linux_ppc64le.tar.gz
+    Linux_ppc64le: sha256:676a542c9766a772445f132eb017df8533f23b3fb9e7af5c12f5239a44a5c984
+    # https://github.com/tektoncd/cli/releases/download/v0.37.0/tkn_0.37.0_Linux_s390x.tar.gz
+    Linux_s390x: sha256:63504d50c2c6eb538aa5495111efd63946fc7e3df841f03e45a51d75ed71a51a
+    # https://github.com/tektoncd/cli/releases/download/v0.37.0/tkn_0.37.0_Linux_x86_64.tar.gz
+    Linux_x86_64: sha256:3430878665d3c1026d510d9daf6e26fe72454da9ca2cdc34bd7c5fca75c3322f
+    # https://github.com/tektoncd/cli/releases/download/v0.37.0/tkn_0.37.0_Windows_x86_64.zip
+    Windows_x86_64: sha256:29128908f8d60072c96eb8577f9fa344193f3e33b5a0e3b63c146cb454a5f38f
