@@ -1,6 +1,6 @@
 ---
 # defaults file for tkn
-tkn_ver: 0.37.0
+tkn_ver: 0.43.0
 tkn_parent_install_dir: /usr/local
 
 tkn_mirror: https://github.com/tektoncd/cli/releases/download
@@ -53,3 +53,75 @@ tkn_checksums:
     Linux_x86_64: sha256:3430878665d3c1026d510d9daf6e26fe72454da9ca2cdc34bd7c5fca75c3322f
     # https://github.com/tektoncd/cli/releases/download/v0.37.0/tkn_0.37.0_Windows_x86_64.zip
     Windows_x86_64: sha256:29128908f8d60072c96eb8577f9fa344193f3e33b5a0e3b63c146cb454a5f38f
+  # https://github.com/tektoncd/cli/releases/download/v0.37.1/checksums.txt
+  '0.37.1':
+    # https://github.com/tektoncd/cli/releases/download/v0.37.1/tkn_0.37.1_Linux_aarch64.tar.gz
+    Linux_aarch64: sha256:c9c052f297fe49fe6a12ee87ae4df0deaebe7a551f649e4fa413f44e62dcc57a
+    # https://github.com/tektoncd/cli/releases/download/v0.37.1/tkn_0.37.1_Linux_ppc64le.tar.gz
+    Linux_ppc64le: sha256:9495f1e14eeb00d1a4fd9e77dd52a9593adf4ff4b062a2002e653a739eb0ce8f
+    # https://github.com/tektoncd/cli/releases/download/v0.37.1/tkn_0.37.1_Linux_s390x.tar.gz
+    Linux_s390x: sha256:ac96a9f97f3565d1120c1503ccbf5715347cd20b9b2c87d32582c82f736bd3b8
+    # https://github.com/tektoncd/cli/releases/download/v0.37.1/tkn_0.37.1_Linux_x86_64.tar.gz
+    Linux_x86_64: sha256:f25eaabcc01ce8423171f79a423f4c621cf88d2ce37eaa18bb95130c2857bdbd
+    # https://github.com/tektoncd/cli/releases/download/v0.37.1/tkn_0.37.1_Windows_x86_64.zip
+    Windows_x86_64: sha256:7a9c4161dd8da2d4a5a636e3e06bef2c0e2705e9c94cb6e6a384a72190ab27ba
+  # https://github.com/tektoncd/cli/releases/download/v0.40.0/checksums.txt
+  '0.40.0':
+    # https://github.com/tektoncd/cli/releases/download/v0.40.0/tkn_0.40.0_Linux_aarch64.tar.gz
+    Linux_aarch64: sha256:e9f89f114c590e0049d5e6213c240e54ec55ab0235df120ae2faaa25f33db779
+    # https://github.com/tektoncd/cli/releases/download/v0.40.0/tkn_0.40.0_Linux_ppc64le.tar.gz
+    Linux_ppc64le: sha256:fb8d68887060433e08a110678d5a2c91aabae69a363aa4fba6aee632e264ff51
+    # https://github.com/tektoncd/cli/releases/download/v0.40.0/tkn_0.40.0_Linux_s390x.tar.gz
+    Linux_s390x: sha256:1326d5b49f0ebbff4db46f6ec90b1a822009780ed69ff86721dbf113c2d9eb06
+    # https://github.com/tektoncd/cli/releases/download/v0.40.0/tkn_0.40.0_Linux_x86_64.tar.gz
+    Linux_x86_64: sha256:98cf4fa939b0ad391074f9ad72188197cb50f2e8efa8f3fbbff5815094998354
+    # https://github.com/tektoncd/cli/releases/download/v0.40.0/tkn_0.40.0_Windows_x86_64.zip
+    Windows_x86_64: sha256:ab62363c501afca8a8ce59654240eff7c1d1f4f1ec9d6558501c84b80292577d
+  # https://github.com/tektoncd/cli/releases/download/v0.41.0/checksums.txt
+  '0.41.0':
+    # https://github.com/tektoncd/cli/releases/download/v0.41.0/tkn_0.41.0_Linux_aarch64.tar.gz
+    Linux_aarch64: sha256:a05ff4040fd54f8d744e435f185045dd8fec31e6fd285c40ea88ee09dcafdea8
+    # https://github.com/tektoncd/cli/releases/download/v0.41.0/tkn_0.41.0_Linux_ppc64le.tar.gz
+    Linux_ppc64le: sha256:8cb6d577b27eafe14957b683badf50a1e094a91b022240221db5cc987977ec58
+    # https://github.com/tektoncd/cli/releases/download/v0.41.0/tkn_0.41.0_Linux_s390x.tar.gz
+    Linux_s390x: sha256:8444cb84da0d2f6578fe7e075ccc02bd8052769044e04fd670d763d9f4e7290c
+    # https://github.com/tektoncd/cli/releases/download/v0.41.0/tkn_0.41.0_Linux_x86_64.tar.gz
+    Linux_x86_64: sha256:4fceaf108c6414af0a57bd37286a195ab026a91b65af19055fe37a22fa9cae9d
+    # https://github.com/tektoncd/cli/releases/download/v0.41.0/tkn_0.41.0_Windows_x86_64.zip
+    Windows_x86_64: sha256:3894e99917fb0962989bd8001a24031bfcf47e6f7fabec655b8b895ce2e1e6f3
+  # https://github.com/tektoncd/cli/releases/download/v0.41.1/checksums.txt
+  '0.41.1':
+    # https://github.com/tektoncd/cli/releases/download/v0.41.1/tkn_0.41.1_Linux_aarch64.tar.gz
+    Linux_aarch64: sha256:2431930159772b5af1b29b2bf74b2989c5aab93e7da934abaf089b13a692d2c8
+    # https://github.com/tektoncd/cli/releases/download/v0.41.1/tkn_0.41.1_Linux_ppc64le.tar.gz
+    Linux_ppc64le: sha256:871a1236b1d3203bd7ca8673e03940eab09408aed45e7e7d454143786c8c3adc
+    # https://github.com/tektoncd/cli/releases/download/v0.41.1/tkn_0.41.1_Linux_s390x.tar.gz
+    Linux_s390x: sha256:88d4d058cfd3ad59ad0f47c03733b8eb03b1b98caba95400fe0d7081f4efe687
+    # https://github.com/tektoncd/cli/releases/download/v0.41.1/tkn_0.41.1_Linux_x86_64.tar.gz
+    Linux_x86_64: sha256:ea05ff1637e2d22c7a0cdb8922ae51719ad603e0b5e37aff4b4a90790a1c24f8
+    # https://github.com/tektoncd/cli/releases/download/v0.41.1/tkn_0.41.1_Windows_x86_64.zip
+    Windows_x86_64: sha256:00c456d38d9605cbc658959855f86bf0cce109dedcc97804ec9bc9aa68878720
+  # https://github.com/tektoncd/cli/releases/download/v0.42.0/checksums.txt
+  '0.42.0':
+    # https://github.com/tektoncd/cli/releases/download/v0.42.0/tkn_0.42.0_Linux_aarch64.tar.gz
+    Linux_aarch64: sha256:412d1698de26240d611944ee61f29bcdd6fb50386d4ad657c35ae07eb33a4a0f
+    # https://github.com/tektoncd/cli/releases/download/v0.42.0/tkn_0.42.0_Linux_ppc64le.tar.gz
+    Linux_ppc64le: sha256:7b6d75f7896591a7646c6c3f4a9e07c7218aae246c966c9102fd288101bdf162
+    # https://github.com/tektoncd/cli/releases/download/v0.42.0/tkn_0.42.0_Linux_s390x.tar.gz
+    Linux_s390x: sha256:a3cfc12cbe6220da667e7e3b67780294e3edb5d19a63e4339cd85081818d21c3
+    # https://github.com/tektoncd/cli/releases/download/v0.42.0/tkn_0.42.0_Linux_x86_64.tar.gz
+    Linux_x86_64: sha256:e21a96c454502457f1970d720da15153b8b0623b2de2c13598ff96fc98e69c44
+    # https://github.com/tektoncd/cli/releases/download/v0.42.0/tkn_0.42.0_Windows_x86_64.zip
+    Windows_x86_64: sha256:d49db0ce35f4b6c38d83048e35d9eb8f286a2d251a6bd365a8124e730069ebc7
+  # https://github.com/tektoncd/cli/releases/download/v0.43.0/checksums.txt
+  '0.43.0':
+    # https://github.com/tektoncd/cli/releases/download/v0.43.0/tkn_0.43.0_Linux_aarch64.tar.gz
+    Linux_aarch64: sha256:e3102f3f6344cf1df2e228374ed7a31f76715829b7d383045eec502e0df3c747
+    # https://github.com/tektoncd/cli/releases/download/v0.43.0/tkn_0.43.0_Linux_ppc64le.tar.gz
+    Linux_ppc64le: sha256:7d900fdd515bbb75c4f341df01045e4da060cd021c5e3ab5dfa2eeaa8dbaa108
+    # https://github.com/tektoncd/cli/releases/download/v0.43.0/tkn_0.43.0_Linux_s390x.tar.gz
+    Linux_s390x: sha256:444cf7ae2a70074c5f258d5d4230b588022cc7f793ed06e03eb781d3a135f6a1
+    # https://github.com/tektoncd/cli/releases/download/v0.43.0/tkn_0.43.0_Linux_x86_64.tar.gz
+    Linux_x86_64: sha256:8a5cbeed07fcfd519199c84f93d08ec2c5d3ccea987b4573b1cd3b8def19ceb5
+    # https://github.com/tektoncd/cli/releases/download/v0.43.0/tkn_0.43.0_Windows_x86_64.zip
+    Windows_x86_64: sha256:c57dc0f0e97414a7482cb9a420d47eab85410903fabc072925edb09691f0aadc
